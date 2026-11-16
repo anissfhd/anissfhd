@@ -16,6 +16,12 @@ Je vous invite à parcourir mes projets ci-dessous. Pour chacun d'eux, une court
 
 ## IA & Machine Learning
 
+### [NeuroEntrepreneur AI Coach](https://github.com/anissfhd/neuroentrepreneur)
+Un coach conversationnel qui aide à clarifier une idée, à étudier un marché et à transformer une offre choisie en plan de tâches. LangGraph orchestre le dialogue et les confirmations, SQLite conserve l’historique et un processus dédié surveille les échéances.
+
+`Python` `LangGraph` `OpenAI` `Streamlit` `SQLite` `Docker`
+
+
 ### [Agentic Vectorial Graph RAG](https://github.com/anissfhd/agentic-vectorial-graph-rag)
 Un assistant documentaire sur une thèse scientifique de 206 pages qui **décide lui-même** comment répondre : recherche vectorielle, graphe de connaissances, les deux, ou « Je ne sais pas ». 7 méthodes de chunking et 7 modèles d'embedding réellement comparés, un graphe Neo4j Aura de 66 nœuds et 171 relations, et un agent Q-Learning orchestré par LangGraph. Chaque chiffre du README remonte à un artefact versionné y compris celui qui dit que la fusion RRF a *dégradé* les résultats.
 
