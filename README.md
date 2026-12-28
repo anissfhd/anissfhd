@@ -41,11 +41,6 @@ A year of hourly sensor readings, and two anomaly detectors that agree on only *
 
 `pandas` `scikit-learn` `Isolation Forest` `Ridge Regression` `Jupyter`
 
-### [AR 3D Menu](https://github.com/anissfhd/ar-3d-menu)
-A restaurant menu in augmented reality: photos of a dish become a real 3D model through photogrammetry, cleaned of stray fragments and rescaled to its **true size**, then placed on the diner's table from a QR code — no app, on both Android and iPhone. 101 passing tests.
-
-`Python` `Flask` `Photogrammetry` `model-viewer` `WebXR` `ARKit` `Blender`
-
 ### [Sales AI Platform — Specification](https://github.com/anissfhd/sales-ai-platform-specs)
 Design work rather than code: ~68,000 words defining an autonomous multi-country B2B prospecting platform a 13-stage company lifecycle, compliance as a hard gate, and a full vendor benchmark.
 

@@ -42,11 +42,6 @@ Un an de mesures horaires de capteurs, et deux détecteurs d'anomalies qui ne s'
 
 `pandas` `scikit-learn` `Isolation Forest` `Régression Ridge` `Jupyter`
 
-### [AR 3D Menu](https://github.com/anissfhd/ar-3d-menu)
-Une carte de restaurant en réalité augmentée : les photos d'un plat deviennent un vrai modèle 3D par photogrammétrie, nettoyé de ses fragments parasites et remis à sa **taille réelle**, puis posé sur la table du client depuis un QR code — sans application, sur Android comme sur iPhone. 101 tests réussis.
-
-`Python` `Flask` `Photogrammétrie` `model-viewer` `WebXR` `ARKit` `Blender`
-
 ### [Sales AI Platform — Spécification](https://github.com/anissfhd/sales-ai-platform-specs)
 Un travail de conception plutôt que du code : environ 68 000 mots définissant une plateforme autonome de prospection B2B multi-pays un cycle de vie en 13 étapes, la conformité comme barrière stricte, et un benchmark fournisseur complet.
 
